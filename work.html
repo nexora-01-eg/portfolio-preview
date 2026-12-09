@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد صادق — الأعمال</title>
+<meta name="description" content="مشاريع محمد صادق: هوية بصرية، تغليف، محتوى وحملات.">
+<link rel="alternate" hreflang="ar" href="work.html">
+<link rel="alternate" hreflang="en" href="work-en.html">
+<link rel="alternate" hreflang="x-default" href="work.html">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/system.css">
+<link rel="stylesheet" href="src/page.css">
+<script src="src/motion.js" defer></script>
+
+<style>
+  .page-head{padding-block:var(--s-8) var(--s-6);border-block-end:1px solid var(--c-line)}
+  .filters{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-block:var(--s-6) var(--s-7)}
+  .filters button{
+    font:inherit;font-size:var(--t-caption);padding:9px 16px;border-radius:var(--r-pill);
+    border:1px solid var(--c-line);background:transparent;color:var(--c-text-3);cursor:pointer;
+    transition:color var(--d-fast),border-color var(--d-fast),background var(--d-fast);
+  }
+  .filters button:hover{color:var(--c-gold-200);border-color:var(--c-line-2)}
+  .filters button[aria-pressed="true"]{background:var(--c-fill-2);border-color:var(--c-line-2);color:var(--c-gold-100)}
+  .filters button:focus-visible{outline:2px solid var(--c-focus);outline-offset:2px}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--grid-gap)}
+  @media(max-width:900px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:620px){.work-grid{grid-template-columns:1fr}.filters button{min-height:44px}}
+  .work-grid .card__body p{text-wrap:pretty}
+  .empty{display:none;padding-block:var(--s-8);color:var(--c-text-3);text-align:center}
+  #grid .card[hidden]{display:none!important}
+</style>
+</head>
+<body class="sys">
+
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="home.html" aria-label="محمد صادق — الرئيسية">
+      <span class="ms">MS</span>
+      <span class="nm">محمد صادق<small>هوية · ويب · محتوى</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="home.html">الرئيسية</a>
+      <a href="work.html" aria-current="page">الأعمال</a>
+      <a href="services.html">الخدمات</a>
+      <a href="about.html">عني</a>
+      <a href="lab.html">المعمل</a>
+      <a href="contact.html">تواصل</a>
+    </nav>
+    <div class="top-actions">
+      <a class="lang" href="work-en.html" hreflang="en" lang="en" rel="alternate" data-langswitch>English</a>
+      <a class="btn btn--gold btn--sm" href="https://wa.me/201000025168">كلّمني</a>
+    </div>
+  </div>
+</header>
+
+
+<main id="main" class="wrap">
+
+  <section class="page-head">
+    <p class="eyebrow" style="margin-bottom:var(--s-3)"><span class="num">01</span> الأعمال</p>
+    <h1 class="d-h1 gold-grad" style="margin-bottom:var(--s-4)">كل المشاريع</h1>
+    <p class="d-lead">شغل كامل: هوية، تغليف، محتوى، وحملات. كل مشروع بدأ من فكرة واحدة واتنفّذ لحد آخر تطبيق.</p>
+  </section>
+
+  <div class="filters" role="group" aria-label="فلترة الأعمال">
+    <button type="button" data-filter="all" aria-pressed="true">الكل</button>
+    <button type="button" data-filter="identity" aria-pressed="false">هوية</button>
+    <button type="button" data-filter="packaging" aria-pressed="false">تغليف</button>
+    <button type="button" data-filter="content" aria-pressed="false">محتوى</button>
+    <button type="button" data-filter="campaign" aria-pressed="false">حملات</button>
+  </div>
+
+  <section class="work-grid" id="grid" aria-live="polite">
+
+    <a class="card" href="work-nexora.html" data-cat="identity">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/nx-king-420.webp 420w, assets/i/nx-king-640.webp 640w, assets/i/nx-king-900.webp 900w, assets/nx-king.webp 1000w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/nx-king.webp" width="1000" height="1500" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="Nexora — ملك شطرنج أسود بسلسلة دهبي" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">Nexora</span><span class="tag">هوية</span></div>
+        <p class="d-caption">نظام هوية بيقرأ عربي وإنجليزي كنظام واحد، من اللوجو للداشبورد.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-nexora.html" data-cat="identity">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/nx-slide14-420.webp 420w, assets/i/nx-slide14-640.webp 640w, assets/i/nx-slide14-900.webp 900w, assets/nx-slide14.webp 1100w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/nx-slide14.webp" width="1100" height="1375" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="لابتوب على صخرة وعليه عملة Nexora" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">Nexora — تطبيقات</span><span class="tag">هوية</span></div>
+        <p class="d-caption">تطبيق الهوية على أجهزة ومطبوعات ومنصات رقمية.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-mas.html" data-cat="packaging">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/mas-hero-420.webp 420w, assets/i/mas-hero-640.webp 640w, assets/i/mas-hero-900.webp 900w, assets/i/mas-hero-1200.webp 1200w, assets/mas-hero.webp 1344w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/mas-hero.webp" width="1344" height="576" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="M.A.S — مشهد تغليف كرافت على خلفية أزرق" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">M.A.S</span><span class="tag">تغليف</span></div>
+        <p class="d-caption">علامة تغليف صناعية كاملة: لوجو، عائلة منتجات، ومطبوعات.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-marine.html" data-cat="identity">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/marine-lockup-420.webp 420w, assets/i/marine-lockup-640.webp 640w, assets/i/marine-lockup-900.webp 900w, assets/i/marine-lockup-1200.webp 1200w, assets/marine-lockup.webp 1500w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/marine-lockup.webp" width="1500" height="1000" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="M.A.S Marine — سبع نسخ من اللوجو على لوح واحد" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">M.A.S Marine</span><span class="tag">هوية</span></div>
+        <p class="d-caption">نفس الحروف، شركة تانية: نظام لوجو بسبع نسخ وقواعد استخدام.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-she.html" data-cat="identity">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/she-lockup-420.webp 420w, assets/i/she-lockup-640.webp 640w, assets/i/she-lockup-900.webp 900w, assets/i/she-lockup-1200.webp 1200w, assets/she-lockup.webp 1500w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/she-lockup.webp" width="1500" height="1500" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="SHE — لوجو فراشة وردي وأخضر على أسود" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">SHE</span><span class="tag">هوية</span></div>
+        <p class="d-caption">براند نسائي: علامة، ألوان، وتطبيقات على المنتج.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-amira.html" data-cat="content">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/amira-perfume-420.webp 420w, assets/i/amira-perfume-640.webp 640w, assets/amira-perfume.webp 900w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/amira-perfume.webp" width="900" height="1125" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="Amira — مشهد عطور وورد على رخام" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">Amira</span><span class="tag">محتوى</span></div>
+        <p class="d-caption">مشاهد منتج وحملة عطور بنفس الإضاءة واللون في كل صورة.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-pmp.html" data-cat="campaign">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/pmp-ad1-420.webp 420w, assets/i/pmp-ad1-640.webp 640w, assets/pmp-ad1.webp 800w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/pmp-ad1.webp" width="800" height="1000" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="Physics Master Pro — إعلان نظام إدارة مدرسة بالعربي" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">Physics Master Pro</span><span class="tag">حملات</span></div>
+        <p class="d-caption">إعلان بيعرض المشكلة والحل في صورة واحدة، بالعربي.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-coffee.html" data-cat="content">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/coffee-1-420.webp 420w, assets/i/coffee-1-640.webp 640w, assets/coffee-1.webp 800w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/coffee-1.webp" width="800" height="1199" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="بوستر آيس لاتيه أخضر لكافيه" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">AL-DEWAN Coffee</span><span class="tag">محتوى</span></div>
+        <p class="d-caption">بوسترات مشروبات بنفس النظام اللوني والطباعة.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-rollz.html" data-cat="campaign">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/rollz-1-420.webp 420w, assets/rollz-1.webp 520w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/rollz-1.webp" width="520" height="650" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="إعلان ساندويتشات عربي لمطعم Rollz" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">Rollzwich</span><span class="tag">حملات</span></div>
+        <p class="d-caption">إعلان مطعم عربي برسالة واحدة واضحة والعرض في المقدمة.</p>
+      </div>
+    </a>
+
+    <a class="card" href="work-nexora.html" data-cat="campaign">
+      <div class="card__media"><picture><source type="image/webp" srcset="assets/i/nx-rocket-420.webp 420w, assets/i/nx-rocket-640.webp 640w, assets/i/nx-rocket-900.webp 900w, assets/nx-rocket.webp 1000w" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw"><img src="assets/nx-rocket.webp" width="1000" height="1000" sizes="(max-width:620px) 92vw, (max-width:900px) 48vw, 31vw" alt="صاروخ دهبي بين السحاب" loading="lazy" decoding="async"></picture></div>
+      <div class="card__body">
+        <div class="card__meta"><span class="d-h4">حملات Nexora</span><span class="tag">حملات</span></div>
+        <p class="d-caption">مجموعة إعلانات عربي على شبكة واحدة، من الفكرة للتنفيذ.</p>
+      </div>
+    </a>
+
+  </section>
+
+  <p class="empty" id="empty">مفيش مشاريع في التصنيف ده لسه.</p>
+
+</main>
+
+<footer class="wrap">
+  <div class="foot-in">
+    <span>© 2026 محمد صادق</span>
+    <span>طنطا، مصر</span>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var btns = document.querySelectorAll('.filters button');
+  var cards = document.querySelectorAll('#grid .card');
+  var empty = document.getElementById('empty');
+  btns.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.dataset.filter;
+      btns.forEach(function(x){ x.setAttribute('aria-pressed', String(x === b)); });
+      var shown = 0;
+      cards.forEach(function(c){
+        var ok = f === 'all' || c.dataset.cat === f;
+        c.hidden = !ok;
+        if (ok) shown++;
+      });
+      empty.style.display = shown ? 'none' : 'block';
+    });
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var K='ms-lang',d=document.documentElement,cur=d.lang==='en'?'en':'ar';
+  function go(to){
+    var p=location.pathname;
+    if(to==='en'&&/\.html$/.test(p)&&!/-en\.html$/.test(p)) return p.replace(/\.html$/,'-en.html');
+    if(to==='ar'&&/-en\.html$/.test(p)) return p.replace(/-en\.html$/,'.html');
+    return null;
+  }
+  try{
+    var saved=localStorage.getItem(K);
+    if(!saved){
+      saved=(navigator.language||'ar').toLowerCase().indexOf('ar')===0?'ar':'en';
+      localStorage.setItem(K,saved);
+    }
+    if(saved!==cur){var t=go(saved);if(t&&location.search.indexOf('stay')<0)location.replace(t);}
+  }catch(e){}
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest('[data-langswitch]');
+    if(a){try{localStorage.setItem(K,a.getAttribute('hreflang'))}catch(e){}}
+  });
+})();
+</script>
+</body>
+</html>

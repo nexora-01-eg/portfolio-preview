@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد صادق — تواصل</title>
+<meta name="description" content="تواصل مع محمد صادق على واتساب: ابعت فكرة المشروع وهرد بالخطة والوقت والسعر.">
+<link rel="alternate" hreflang="ar" href="contact.html">
+<link rel="alternate" hreflang="en" href="contact-en.html">
+<link rel="alternate" hreflang="x-default" href="contact.html">
+<link rel="stylesheet" href="src/fonts.css">
+<link rel="stylesheet" href="src/system.css">
+<link rel="stylesheet" href="src/page.css">
+<script src="src/motion.js" defer></script>
+
+</head>
+<body class="sys">
+
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="home.html" aria-label="محمد صادق — الرئيسية">
+      <span class="ms">MS</span>
+      <span class="nm">محمد صادق<small>هوية · ويب · محتوى</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="home.html">الرئيسية</a>
+      <a href="work.html">الأعمال</a>
+      <a href="services.html">الخدمات</a>
+      <a href="about.html">عني</a>
+      <a href="lab.html">المعمل</a>
+      <a href="contact.html" aria-current="page">تواصل</a>
+    </nav>
+    <div class="top-actions">
+      <a class="lang" href="contact-en.html" hreflang="en" lang="en" rel="alternate" data-langswitch>English</a>
+      <a class="btn btn--gold btn--sm" href="https://wa.me/201000025168">كلّمني</a>
+    </div>
+  </div>
+</header>
+
+
+<main id="main" class="wrap">
+
+  <section class="contact-head">
+    <span class="chip chip--live" style="margin-bottom:var(--s-5)"><i></i> متاح لمشاريع جديدة</span>
+    <h1 class="d-h1 gold-grad" style="margin-bottom:var(--s-4)">ابعت الفكرة، وهرد عليك</h1>
+    <p class="d-lead" style="margin-inline:auto">الواتساب أسرع طريقة. اكتبلي المشروع في سطرين، وأنا برد بالخطة والوقت والسعر.</p>
+    <div class="contact-cta">
+      <a class="btn btn--gold btn--lg" href="https://wa.me/201000025168">كلّمني على واتساب</a>
+      <a class="btn btn--ghost btn--lg" href="work.html">شوف الأعمال</a>
+    </div>
+    <p class="d-caption">الرقم: +20 100 002 5168</p>
+  </section>
+
+  <section class="band">
+    <div class="trio">
+      <div class="how"><b>ابعت إيه</b><span>نوع الشغل (هوية، موقع، محتوى)، والجمهور، وأي حاجة بتحبها أو بتكرهها في شكلك الحالي.</span></div>
+      <div class="how"><b>ترد إمتى</b><span>على نفس الرقم، ولو محتاج تفاصيل أكتر بسألك قبل ما أقول سعر.</span></div>
+      <div class="how"><b>فين</b><span>طنطا، مصر. الشغل بيتم عن بعد، والتسليم على النت.</span></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <div class="foot-in">
+    <span>© 2026 محمد صادق</span>
+    <span>طنطا، مصر</span>
+  </div>
+</footer>
+
+
+<script>
+(function(){
+  var K='ms-lang',d=document.documentElement,cur=d.lang==='en'?'en':'ar';
+  function go(to){
+    var p=location.pathname;
+    if(to==='en'&&/\.html$/.test(p)&&!/-en\.html$/.test(p)) return p.replace(/\.html$/,'-en.html');
+    if(to==='ar'&&/-en\.html$/.test(p)) return p.replace(/-en\.html$/,'.html');
+    return null;
+  }
+  try{
+    var saved=localStorage.getItem(K);
+    if(!saved){
+      saved=(navigator.language||'ar').toLowerCase().indexOf('ar')===0?'ar':'en';
+      localStorage.setItem(K,saved);
+    }
+    if(saved!==cur){var t=go(saved);if(t&&location.search.indexOf('stay')<0)location.replace(t);}
+  }catch(e){}
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest('[data-langswitch]');
+    if(a){try{localStorage.setItem(K,a.getAttribute('hreflang'))}catch(e){}}
+  });
+})();
+</script>
+</body>
+</html>
